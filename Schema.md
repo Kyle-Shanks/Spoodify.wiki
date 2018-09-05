@@ -98,22 +98,24 @@ column name | data type | details
 --- |:---:| ---
 `id` | integer | not null, primary-key
 `user_id` | integer | not null, indexed, foreign-key
-`artist_id` | integer | not null, indexed, foreign-key
+`followable_id` | integer | not null, indexed, foreign-key
+`followable_type` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
+* polymorphic association for `artists` and `playlists`
 * `user_id` references `users`
-* `artist_id` references `artists`
-* index on `[:user_id, :artist_id]`, `unique: true`
+* index on `[:user_id, :followable_id]`, `unique: true`
 
 ## `friends`
 column name | data type | details
 --- |:---:| ---
 `id` | integer | not null, primary-key
-`follower_id` | integer | not null, indexed, foreign-key
-`followee_id` | integer | not null, indexed, foreign-key
+`friender_id` | integer | not null, indexed, foreign-key
+`friendee_id` | integer | not null, indexed, foreign-key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* `follower_id` and `followee_id` references `users`
+* AB and BA relational table
+* `friender_id` and `friendee_id` references `users`
 * index on `[:follower_id, :followee_id]`, `unique: true`
