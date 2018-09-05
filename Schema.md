@@ -89,7 +89,7 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* polymorphic association for tracks and albums
+* polymorphic association for `tracks` and `albums`
 * `user_id` references `users`
 * index on `[:user_id, :saveable_id]`, `unique: true`
 
@@ -115,6 +115,5 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* `follower_id` references `users`
-* `followee_id` references `users`
+* `follower_id` and `followee_id` references `users`
 * index on `[:follower_id, :followee_id]`, `unique: true`
