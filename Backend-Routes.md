@@ -28,9 +28,9 @@
 ### `playlists`
 * `GET /api/playlists` - Get all playlists (filtered for user)
 * `GET /api/playlists/:playlist_id` - Get specified playlist information
-* `POST /api/playlists` - Create new playlist
-* `PATCH /api/playlists` - Update playlist information
-* `DELETE /api/playlists` - Delete a playlist
+* `POST /api/playlists/:playlist_id` - Create new playlist
+* `PATCH /api/playlists/:playlist_id` - Update playlist information
+* `DELETE /api/playlists/:playlist_id` - Delete a playlist
 
 ### `playlist-tracks`
 * `POST /api/playlist-tracks` - Add track to playlist
