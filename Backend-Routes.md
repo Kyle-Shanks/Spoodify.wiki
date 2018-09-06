@@ -6,12 +6,12 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
-* `POST /api/users` - sign up
+* `GET /api/users` - Returns the user information of playlists, saves, follows, and friends
+* `POST /api/users` - Sign up
 
 ### `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
+* `POST /api/session` - Log in
+* `DELETE /api/session` - Log out
 
 ### `artists`
 * `GET /api/artists` - Get all artists (filtered for user)
