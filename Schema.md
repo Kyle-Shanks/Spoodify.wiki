@@ -22,10 +22,12 @@ column name | data type | details
 `id` | integer | not null, primary-key
 `name` | string | not null, indexed, unique
 `description` | text | 
+`img_url` | string | 
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
 * index on `name`, `unique: true`
+* Blank description will display “This artist does not have images or a bio yet.”
 
 ## `albums`
 column name | data type | details
@@ -34,6 +36,7 @@ column name | data type | details
 `title` | string | not null
 `artist_id` | integer | not null, indexed, foreign-key
 `year` | string | 
+`img_url` | string | 
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
