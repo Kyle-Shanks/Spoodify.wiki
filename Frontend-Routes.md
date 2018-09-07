@@ -8,7 +8,7 @@ My components are organized as follows:
     * Main Content Component
     * `Footer` (Music Player)
 
-The following routes, defined in `App`, will render components between `NavBar` and `Footer`:
+The following routes, defined in `App`, will render components to the right of the `SideBar` and above the `Footer`:
 
 * `/`
   * `Splash`
