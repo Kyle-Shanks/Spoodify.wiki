@@ -99,7 +99,16 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    player: {
+      currentTrack: {
+        title: "Hollywood (feat. Snoop Dogg & Jamie Principle)",
+        artist: "Gorillaz",
+        album: "The Now Now",
+        artwork_url: "https://pbs.twimg.com/profile_images/1002222015263232001/9H7qB_I-_400x400.jpg",
+        source: "https://(...link here...).mp3"
+      }
+    }
   },
   errors: {
     login: ["Incorrect username/password combination"]
