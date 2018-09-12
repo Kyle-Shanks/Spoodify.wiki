@@ -72,13 +72,13 @@ column name | data type | details
 column name | data type | details
 --- |:---:| ---
 `id` | integer | not null, primary-key
-`user_id` | integer | not null, indexed, foreign-key
+`track_id` | integer | not null, indexed, foreign-key
 `playlist_id` | integer | not null, indexed, foreign-key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-* `user_id` references `users`
-* index on `user_id`
+* `track_id` references `tracks`
+* index on `track_id`
 * `playlist_id` references `playlists`
 * index on `playlist_id`
 
