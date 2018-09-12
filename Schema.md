@@ -35,7 +35,7 @@ column name | data type | details
 `id` | integer | not null, primary-key
 `title` | string | not null
 `artist_id` | integer | not null, indexed, foreign-key
-`year` | string | 
+`release_date` | string | 
 `img_url` | string | 
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
